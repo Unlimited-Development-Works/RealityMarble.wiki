@@ -8,6 +8,7 @@ Reality marble is a totally functional computing system.
  - [Unison: A Next-Generation Programming Platform](http://unisonweb.org/)
  - [NixOS: The Purely Functional Linux Distribution](https://nixos.org)
  - [IPFS: InterPlanetary File System](https://ipfs.io/)
+ - [Houyhnhnm Computing](https://ngnghm.github.io/)
 
 ### Operating Function
 
@@ -24,7 +25,7 @@ This is the guts of the machine, a function which takes the current state of the
 
 ##### (Seq Event)
 
-This is the infinite sequence of all events the machine machine ever receives - user inputs and network packets.
+This is the infinite sequence of all events the machine machine ever receives - user inputs and communication from other machines.
 
 ##### (Seq State)
 
